@@ -2,116 +2,116 @@
 
 # 🎨 MyMilanote
 
-### Votre espace de travail visuel, tout-en-un.
+### Your all-in-one visual workspace.
 
-*Organisez vos idées, vos projets et votre code sur un canvas infini — avec génération de diagrammes, IA locale et outils de productivité intégrés.*
+*Organize your ideas, projects, and code on an infinite canvas — with code diagram generation, local AI, and built-in productivity tools.*
 
-[![Télécharger](https://img.shields.io/badge/⬇_Télécharger-Windows-2563eb?style=for-the-badge)](https://github.com/HashTheBoard/mymilanote-releases/releases/latest)
-[![Version](https://img.shields.io/github/v/release/HashTheBoard/mymilanote-releases?style=for-the-badge&label=Dernière%20version&color=22c55e)](https://github.com/HashTheBoard/mymilanote-releases/releases/latest)
+[![Download](https://img.shields.io/badge/⬇_Download-Windows-2563eb?style=for-the-badge)](https://github.com/HashTheBoard/mymilanote-releases/releases/latest)
+[![Version](https://img.shields.io/github/v/release/HashTheBoard/mymilanote-releases?style=for-the-badge&label=Latest&color=22c55e)](https://github.com/HashTheBoard/mymilanote-releases/releases/latest)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078d4?style=for-the-badge&logo=windows)
 
 </div>
 
 ---
 
-## ✨ Qu'est-ce que MyMilanote ?
+## ✨ What is MyMilanote?
 
-MyMilanote est une application de bureau qui réunit un **tableau blanc visuel** (notes, cartes, colonnes, images, liens, todos) et des outils de productivité avancés, le tout dans une interface fluide et moderne.
+MyMilanote is a desktop app that combines a **visual whiteboard** (notes, cards, columns, images, links, to-dos) with advanced productivity tools, all in a smooth, modern interface.
 
-C'est l'endroit idéal pour **réfléchir, organiser et structurer** : moodboards, plans de projet, prises de notes, cartographie d'idées… et même **visualiser l'architecture de vos projets de code**.
+It's the perfect place to **think, organize, and structure** your work: moodboards, project plans, note-taking, idea mapping… and even **visualize the architecture of your code projects**.
 
 ---
 
-## 🚀 Fonctionnalités
+## 🚀 Features
 
-| | Fonctionnalité | Description |
+| | Feature | Description |
 |---|---|---|
-| 🖼️ | **Canvas infini** | Un espace de travail illimité basé sur des cartes, notes, colonnes, images et liens, à la Milanote. |
-| 🗂️ | **Tableaux imbriqués** | Organisez vos idées en sous-tableaux navigables (fil d'Ariane intégré). |
-| 📊 | **Diagrammes de code** | Générez automatiquement des diagrammes de dépendances/modules/classes depuis vos projets **Python & TypeScript**. |
-| 🧜 | **Mermaid** | Créez et affichez des diagrammes Mermaid directement sur le canvas. |
-| 🤖 | **IA locale** | Discutez avec un LLM local (compatible **Ollama**) sans envoyer vos données dans le cloud. |
-| ⏱️ | **Productivité** | Timer, agenda et alertes intégrés pour rester concentré. |
-| 💾 | **Sauvegarde auto** | Auto-save configurable (de 10 s à 30 min) — vos `.milanote` toujours à jour. |
-| 📤 | **Export** | Exportez votre travail en **PNG**, **SVG** ou **Markdown**. |
-| ☁️ | **Collaboration cloud** | Mode collaboratif temps réel avec compte utilisateur *(selon abonnement)*. |
-| 🔄 | **Mises à jour automatiques** | L'app se met à jour toute seule, sans réinstallation. |
+| 🖼️ | **Infinite canvas** | An unlimited workspace built on cards, notes, columns, images, and links — Milanote-style. |
+| 🗂️ | **Nested boards** | Organize your ideas into navigable sub-boards (with a built-in breadcrumb trail). |
+| 📊 | **Code diagrams** | Automatically generate dependency / module / class diagrams from your **Python & TypeScript** projects. |
+| 🧜 | **Mermaid** | Create and render Mermaid diagrams directly on the canvas. |
+| 🤖 | **Local AI** | Chat with a local LLM (**Ollama**-compatible) without sending your data to the cloud. |
+| ⏱️ | **Productivity** | Built-in timer, agenda, and alerts to help you stay focused. |
+| 💾 | **Auto-save** | Configurable auto-save (from 10 s to 30 min) — your `.milanote` files always up to date. |
+| 📤 | **Export** | Export your work as **PNG**, **SVG**, or **Markdown**. |
+| ☁️ | **Cloud collaboration** | Real-time collaborative mode with a user account *(subscription-based)*. |
+| 🔄 | **Automatic updates** | The app updates itself — no reinstall required. |
 
 ---
 
 ## 📥 Installation (Windows)
 
-1. **[➜ Télécharger la dernière version](https://github.com/HashTheBoard/mymilanote-releases/releases/latest)**
-2. Dans la section **Assets**, télécharge **`MyMilanote_x.y.z_x64-setup.exe`**
-3. Lance le fichier et suis l'installation.
+1. **[➜ Download the latest version](https://github.com/HashTheBoard/mymilanote-releases/releases/latest)**
+2. Under the **Assets** section, download **`MyMilanote_x.y.z_x64-setup.exe`**
+3. Run the file and follow the installer.
 
-> ### ⚠️ « Windows a protégé votre PC »
-> À la première installation, Windows SmartScreen peut afficher un avertissement bleu. C'est **normal** pour une nouvelle application : il suffit de cliquer sur **« Informations complémentaires »** puis **« Exécuter quand même »**.
+> ### ⚠️ "Windows protected your PC"
+> On the first install, Windows SmartScreen may show a blue warning. This is **normal** for a new application: just click **"More info"**, then **"Run anyway"**.
 >
-> *Cet avertissement disparaît une fois l'application connue de Windows.*
+> *This warning goes away once the app becomes known to Windows.*
 
 ---
 
-## 🔄 Mises à jour automatiques
+## 🔄 Automatic Updates
 
-**Tu n'as à installer l'application qu'une seule fois.** 🎉
+**You only need to install the app once.** 🎉
 
-Ensuite, MyMilanote gère ses mises à jour tout seul :
+After that, MyMilanote handles its own updates:
 
 ```
-À chaque démarrage  →  l'app vérifie s'il existe une nouvelle version
+On every launch    →  the app checks for a newer version
         │
         ▼
-Nouvelle version dispo  →  une bannière apparaît en bas à droite :
-                           « 🚀 Nouvelle version disponible »
+New version found  →  a banner appears in the bottom-right corner:
+                      "🚀 New version available"
         │
         ▼
-Tu cliques « Installer & redémarrer »  →  téléchargement + installation
+You click "Install & restart"  →  download + install
         │
         ▼
-L'app redémarre automatiquement sur la dernière version ✅
+The app restarts automatically on the latest version ✅
 ```
 
-- ✅ **Aucune réinstallation manuelle**
-- ✅ **Aucun téléchargement à gérer**
-- ✅ Mises à jour **signées cryptographiquement** (sécurité garantie)
+- ✅ **No manual reinstall**
+- ✅ **No downloads to manage**
+- ✅ Updates are **cryptographically signed** (security guaranteed)
 
 ---
 
-## 💎 Abonnements
+## 💎 Subscriptions
 
-MyMilanote propose une version gratuite et des fonctionnalités premium *(collaboration cloud, etc.)*.
+MyMilanote offers a free version and premium features *(cloud collaboration, etc.)*.
 
-> 💡 Les fonctionnalités avancées s'activent automatiquement selon ton abonnement, depuis l'onglet **Compte** dans l'application. Aucune réinstallation nécessaire.
-
----
-
-## 🖥️ Configuration requise
-
-- **OS** : Windows 10 ou 11 (64 bits)
-- **Espace disque** : ~150 Mo
-- *(Optionnel)* **Python 3** dans le PATH pour la génération de diagrammes de code
-- *(Optionnel)* **Ollama** pour l'IA locale
+> 💡 Advanced features unlock automatically based on your subscription, from the **Account** tab inside the app. No reinstall needed.
 
 ---
 
-## 📦 À propos de ce dépôt
+## 🖥️ System Requirements
 
-Ce dépôt contient **uniquement les versions compilées** (installateurs) de MyMilanote et le manifeste de mise à jour `latest.json`. Le code source n'y figure pas.
+- **OS**: Windows 10 or 11 (64-bit)
+- **Disk space**: ~150 MB
+- *(Optional)* **Python 3** in your PATH for code diagram generation
+- *(Optional)* **Ollama** for local AI
 
-Consulte l'**[historique des versions](https://github.com/HashTheBoard/mymilanote-releases/releases)** pour voir les nouveautés de chaque mise à jour.
+---
+
+## 📦 About This Repository
+
+This repository contains **only the compiled releases** (installers) of MyMilanote and the `latest.json` update manifest. The source code is not hosted here.
+
+Check the **[release history](https://github.com/HashTheBoard/mymilanote-releases/releases)** to see what's new in each update.
 
 ---
 
 ## 💬 Support
 
-Un bug, une question, une suggestion ?
-👉 Ouvre un **[ticket dans les Issues](https://github.com/HashTheBoard/mymilanote-releases/issues)**.
+Found a bug, have a question or a suggestion?
+👉 Open a **[ticket in Issues](https://github.com/HashTheBoard/mymilanote-releases/issues)**.
 
 ---
 
 <div align="center">
 
-*Fait avec ❤️ par HashTheBoard*
+*Made with ❤️ by HashTheBoard*
 
 </div>
